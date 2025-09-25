@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styleform01.css">
+    <title>Formulário</title>
+</head>
+<body>
+
+    <h2>Formulário de Cadastro</h2>
+<form>
+    <div>
+    <p>Dados pessoais:</p>
+    <!-- Input type texto-->
+    <label for="nome">Nome:</label>
+    <input type="text" id="nome" name="nome" placeholder="Nome completo" required><br><br>
+    <!-- Input type email-->
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" placeholder="Exemplo@dominio.com.br" required><br><br>
+
+    <label for="cpf">CPF:</label>
+    <input type="number" id="cpf" name="cpf" placeholder="Insira seu CPF" required><br><br>
+    
+    <label for="data_nasc"> Data de nascimento: </label>
+    <input type="date" id="data_nasc" name="data_nasc" required><br><br>
+
+    <label for="senha">Senha:</label>
+    <input required="" type="password" name="senha" id="senha" placeholder="Senha" minlength="10" aria-required="true"><br><br>
+
+     <!-- Input type Confirmação de senha-->
+    <label for="confirmaçao de senha"> Confirmação de Senha: </label>
+    <input required="" type="password" name="senhaC" id="senhaC" placeholder="Confirmar Senha" minlength="10" aria-required="true"> <br><br>
+    </div>
+
+    <div>
+    <label for="nacionalidade">Nacionalidade:</label>
+    <select name="nacionalidade" id="nacionalidade"><option value="" aria-required="true">Selecione</option>
+    <option value="br">Brasileiro</option>
+    <option value="pt">Portugues</option>
+    <option value="us">Americano</option>
+    <option value="cn">Chines</option>
+    <option value="ar">Argentino</option>
+    <option value="eq">Ecuatoriano</option>
+    <option value="cl">Chileno</option>
+    <option value="us">Françes</option>
+    <option value="de">Alemão</option>
+    <option value="eg">Egipcio</option>
+    <option value="jm">Jamaicano</option>
+    <option value="za">Africano</option></select>
+
+    <label for="nacio_outro">Outro:</label>
+    <textarea name="bio" id="bio" rows="1" cols="40" placeholder="Escreva sua nacionalidade."></textarea><br><br>
+    
+    <!-- Input type radio - opçao de sexo -->
+    <p>sexo:</p>
+    <label><input type="radio" name="sexo" value="Masculino">Masculino</label>
+    <label><input type="radio" name="sexo" value="Feminino">Feminino</label>
+    <label><input type="radio" name="sexo" value="Outro">Outro</label><br><br>
+    </div>
+    
+
+    
+    <div>
+    <p>Endereço</p>
+
+    <label for="estado"> Estado: </label>
+    <input type="text" id="estado" name="estado" placeholder="Digite seu estado" required>
+
+    <label for="cep"> CEP:</label>
+    <input type="number" id="cep" name="cep" placeholder="Insira seu CEP" required>
+    
+    <label for="cidade"> Cidade: </label>
+    <input type="text" id="cidade" name="cidade" placeholder="Digite sua cidade" required><br><br>
+    
+    <label for="Rua"> Rua: </label>
+    <input type="text" id="rua" name="rua" placeholder="Digite sua rua" required>
+
+    <label for="numero_casa"> Nº:</label>
+    <input type="number" id="numero_casa" name="numero_casa" placeholder="Insira o número" required><br><br>
+    
+ <!-- País de Origem-->
+    <label for="pais">País:</label>
+    <select name="pais" id="pais"><option value="" aria-required="true">Selecione</option><br><br>
+    <option value="br">Brasil</option>
+    <option value="pt">Portugal</option>
+    <option value="us">Estados Unidos</option>
+    <option value="cn">China</option>
+    <option value="ar">Argentina</option>
+    <option value="eq">Equador</option>
+    <option value="cl">Chile</option>
+    <option value="us">França</option>
+    <option value="de">Alemanha</option>
+    <option value="eg">Egito</option>
+    <option value="jm">Jamaica</option>
+    <option value="za">Africa do Sul</option>
+    </select>
+   </div>
+
+   <div>
+    <!-- Checkbox - selecione uma opcão de interesse-->
+    <p>Interesses:</p>
+    <label><input type="checkbox" name="interesses" value="esportes">Esportes</label>
+    <label><input type="checkbox" name="interesses" value="música">Música</label>
+    <label><input type="checkbox" name="interesses" value="tecnologia">Tecnologia</label><br><br>
+    <label><input type="checkbox" name="interesses" value="lazer">Lazer</label>
+    <label><input type="checkbox" name="interesses" value="estudos">Estudos</label>
+    <label><input type="checkbox" name="interesses" value="idiomas">Idiomas</label><br><br>
+    <label><input type="checkbox" name="interesses" value="gastronomia">Gastronomia</label>
+    <label><input type="checkbox" name="interesses" value="educação">Educação</label>
+    <label><input type="checkbox" name="interesses" value="esportes radicais">Esportes Radicais</label><br><br>
+    <label><input type="checkbox" name="interesses" value="leitura">Leitura</label>
+    <label><input type="checkbox" name="interesses" value="animais">Animais</label>
+    <label><input type="checkbox" name="interesses" value="games">Games</label>
+
+
+
+
+    <label for="file">Selecione uma foto de perfil</label>
+    <input type="file" id="file" name="file" accept="image/*" ><br><br>
+    <hr>
+
+    <label for="submit"> Enviar</label>
+    <input type="submit" value="Enviar">
+    <input type="reset"  value="limpar"><br><br>
+    </div>
+<form>
+    
+</body>
+</html>
